@@ -89,7 +89,7 @@ export default function Hero() {
                   <span className="text-slate-500">frontend</span>
                   <span className="text-white"> = </span>
                   <span className="text-orange-400">
-                    {siteConfig.experienceSection.frontEnd}
+                    "{siteConfig.experienceSection.frontEnd}"
                   </span>
                 </div>
 

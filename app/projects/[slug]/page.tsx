@@ -22,12 +22,12 @@ export async function generateMetadata({ params }: ProjectPageProps) {
 
   if (!project) {
     return {
-      title: "Project Not Found | John Son",
+      title: "Project Not Found | Jatin Joshi",
     };
   }
 
   return {
-    title: `${project.title} | John Son`,
+    title: `${project.title} | Jatin Joshi`,
     description: project.shortDescription,
   };
 }

@@ -2,48 +2,76 @@ import { siteConfig } from "../data/site";
 
 const skillGroups = [
   {
-    title: "Frontend",
+    title: "Backend Development",
+    skills: [
+      "C#",
+      ".NET 9 / 10",
+      "ASP.NET Core",
+      "ASP.NET MVC",
+      "RESTful APIs",
+      "Microservices",
+      "Blazor Server",
+      "Entity Framework Core",
+      "LINQ",
+    ],
+  },
+  {
+    title: "Frontend Engineering",
     skills: [
       "Angular 13+",
       "TypeScript",
       "JavaScript",
-      "HTML5",
-      "CSS3",
-      "Responsive Design",
+      "HTML5 / CSS3",
+      "Bootstrap",
+      "Tailwind CSS",
+      "Responsive UI",
       "Ionic",
     ],
   },
   {
-    title: "Backend",
-    skills: [
-      "C#",
-      ".NET",
-      "ASP.NET Core",
-      "REST APIs",
-      "Blazor Server",
-      "Entity Framework Core",
-    ],
-  },
-  {
-    title: "Database",
+    title: "Database & Performance",
     skills: [
       "SQL Server",
-      "SQL",
+      "T-SQL",
       "Stored Procedures",
-      "Database Design",
+      "Database Schema Design",
       "Query Optimization",
+      "Indexing & Performance",
     ],
   },
   {
-    title: "Tools & Practices",
+    title: "Cloud & DevOps",
     skills: [
-      "Git",
-      "GitHub",
-      "Visual Studio",
-      "VS Code",
-      "Postman",
-      "API Integration",
-      "Agile Development",
+      "Microsoft Azure",
+      "Azure App Service",
+      "Azure SQL Database",
+      "Azure Blob Storage",
+      "Azure DevOps Pipelines",
+      "CI/CD Automation",
+      "Git & GitHub",
+    ],
+  },
+  {
+    title: "Security & Integrations",
+    skills: [
+      "OAuth 2.0 & JWT",
+      "Role-Based Access Control (RBAC)",
+      "SignalR (Real-time)",
+      "WhatsApp Business API",
+      "Flywire Payment Gateway",
+      "Zoho CRM Integration",
+      "OneSignal Push Notifications",
+    ],
+  },
+  {
+    title: "Engineering Practices",
+    skills: [
+      "3-Tier Architecture",
+      "Agile & Sprint Planning",
+      "Code Reviews",
+      "Postman API Testing",
+      "Technical Documentation",
+      "Troubleshooting & Triage",
     ],
   },
 ];
@@ -69,7 +97,7 @@ export default function Skills() {
         </div>
 
         {/* Skill Groups */}
-        <div className="mt-12 grid gap-6 sm:grid-cols-2">
+        <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {skillGroups.map((group) => (
             <div
               key={group.title}

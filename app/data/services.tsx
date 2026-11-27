@@ -9,36 +9,36 @@ export const services: Service[] = [
     number: "01",
     title: "Full-Stack Web Development",
     description:
-      "End-to-end business applications built with .NET, Angular, SQL Server, and modern web development practices.",
+      "End-to-end scalable enterprise solutions designed and built with ASP.NET Core, Angular, SQL Server, and clean multi-tier architecture.",
   },
   {
     number: "02",
-    title: ".NET Development",
+    title: ".NET & REST API Engineering",
     description:
-      "REST APIs, business logic, authentication, integrations, database-driven applications, and backend services.",
+      "High-performance RESTful APIs, microservices, business workflows, RBAC security, JWT authentication, and third-party integrations.",
   },
   {
     number: "03",
-    title: "Angular Development",
+    title: "Angular Frontend Architecture",
     description:
-      "Responsive and maintainable Angular applications with reusable components, forms, dashboards, and API integration.",
+      "Responsive, maintainable single-page applications with modular component hierarchies, reactive state, and seamless API connectivity.",
   },
   {
     number: "04",
-    title: "Blazor Server",
+    title: "Blazor Server Applications",
     description:
-      "Interactive business applications and internal tools using Blazor Server and the .NET ecosystem.",
+      "Interactive real-time enterprise platforms, admin dashboards, and internal business tools utilizing Blazor Server and C#.",
   },
   {
     number: "05",
-    title: "SQL Server Development",
+    title: "SQL Server & Data Modeling",
     description:
-      "Database design, queries, stored procedures, relationships, optimization, and application data integration.",
+      "Relational database schema modeling, stored procedures, complex LINQ queries, indexing, and high-throughput T-SQL performance tuning.",
   },
   {
     number: "06",
-    title: "Ionic Mobile Development",
+    title: "Cloud Deployment & Azure DevOps",
     description:
-      "Cross-platform mobile applications using Ionic and Angular with reliable backend API integration.",
+      "Production deployment and infrastructure setup on Microsoft Azure (App Service, Azure SQL, Blob Storage) with automated CI/CD pipelines.",
   },
 ];

@@ -9,18 +9,33 @@ export default function Experience() {
     >
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         {/* Heading */}
-        <div className="max-w-2xl">
+        <div className="max-w-3xl">
           <p className="text-sm font-semibold uppercase tracking-[0.2em] text-sky-400">
-  {siteConfig.experienceSection.eyebrow}
-</p>
+            {siteConfig.experienceSection.eyebrow}
+          </p>
 
-<h2 className="mt-3 text-3xl font-bold tracking-tight text-white sm:text-4xl">
-  {siteConfig.experienceSection.title}
-</h2>
+          <h2 className="mt-3 text-3xl font-bold tracking-tight text-white sm:text-4xl">
+            {siteConfig.experienceSection.title}
+          </h2>
 
-<p className="mt-4 text-lg leading-8 text-slate-400">
-  {siteConfig.experienceSection.description}
-</p>
+          <p className="mt-4 text-base leading-7 text-slate-400 sm:text-lg sm:leading-8">
+            {siteConfig.experienceSection.description}
+          </p>
+
+          <div className="mt-6 flex flex-wrap gap-2.5">
+            <span className="inline-flex items-center rounded-full border border-sky-400/30 bg-sky-500/10 px-3.5 py-1 text-xs font-medium text-sky-300">
+              ⚡ 6+ Years Experience
+            </span>
+            <span className="inline-flex items-center rounded-full border border-slate-700 bg-slate-800/60 px-3.5 py-1 text-xs font-medium text-slate-300">
+              Full-Stack .NET & Angular
+            </span>
+            <span className="inline-flex items-center rounded-full border border-slate-700 bg-slate-800/60 px-3.5 py-1 text-xs font-medium text-slate-300">
+              Blazor Server & SQL Server
+            </span>
+            <span className="inline-flex items-center rounded-full border border-slate-700 bg-slate-800/60 px-3.5 py-1 text-xs font-medium text-slate-300">
+              Microsoft Azure Deployment
+            </span>
+          </div>
         </div>
 
         {/* Timeline */}

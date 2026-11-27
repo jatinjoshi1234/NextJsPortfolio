@@ -28,7 +28,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
         {project.technologies.slice(0, 4).map((technology) => (
           <span
             key={technology}
-            className="rounded-md bg-slate-950 px-2.5 py-1 text-xs text-slate-500"
+            className="rounded-md border border-slate-800 bg-slate-950 px-2.5 py-1 text-xs font-medium text-slate-300"
           >
             {technology}
           </span>

@@ -2,23 +2,43 @@
 
 import Link from "next/link";
 import { useState } from "react";
+import { usePathname } from "next/navigation";
 import { siteConfig } from "../data/site";
-
-const navigation = [
-  { name: "Home", href: "#home" },
-  { name: "About", href: "#about" },
-  { name: "Services", href: "#services" },
-  { name: "Skills", href: "#skills" },
-  { name: "Projects", href: "#projects" },
-  { name: "Experience", href: "#experience" },
-  { name: "Contact", href: "#contact" },
-];
 
 export default function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const pathname = usePathname();
 
   const closeMenu = () => {
     setMobileMenuOpen(false);
+  };
+
+  const getHref = (href: string) => {
+    if (href.startsWith("#") && pathname !== "/") {
+      return `/${href}`;
+    }
+    if (href.startsWith("/#") && pathname === "/") {
+      return href.substring(1);
+    }
+    return href;
+  };
+
+  const handleNavClick = (
+    e: React.MouseEvent<HTMLAnchorElement>,
+    href: string
+  ) => {
+    closeMenu();
+    if (pathname === "/") {
+      const targetId = href.replace(/^\/?#/, "");
+      if (targetId) {
+        const elem = document.getElementById(targetId);
+        if (elem) {
+          e.preventDefault();
+          elem.scrollIntoView({ behavior: "smooth" });
+          window.history.pushState(null, "", `#${targetId}`);
+        }
+      }
+    }
   };
 
   return (
@@ -36,26 +56,28 @@ export default function Navbar() {
 
         {/* Desktop Navigation */}
         <nav className="hidden items-center gap-6 lg:flex">
-          {siteConfig.navigation.map((item) => (
-            <Link
-              key={item.name}
-              href={item.href}
-              className="text-sm text-slate-400 transition hover:text-white"
-            >
-              {item.name}
-            </Link>
-          ))}
+          {siteConfig.navigation.map((item) => {
+            const resolvedHref = getHref(item.href);
+            return (
+              <Link
+                key={item.name}
+                href={resolvedHref}
+                onClick={(e) => handleNavClick(e, item.href)}
+                className="text-sm text-slate-400 transition hover:text-white"
+              >
+                {item.name}
+              </Link>
+            );
+          })}
         </nav>
 
         {/* Desktop Resume */}
-        <a
+        <Link
           href={siteConfig.resume.url}
-          target="_blank"
-          rel="noopener noreferrer"
           className="hidden rounded-lg border border-sky-400/50 px-4 py-2 text-sm font-medium text-sky-400 transition hover:bg-sky-400 hover:text-slate-950 lg:block"
         >
           {siteConfig.resume.label}
-        </a>
+        </Link>
 
         {/* Mobile button */}
         <button
@@ -96,25 +118,27 @@ export default function Navbar() {
         <div className="border-t border-slate-800 bg-slate-950 lg:hidden">
           <nav className="mx-auto max-w-7xl px-6 py-5">
             <div className="flex flex-col">
-              {siteConfig.navigation.map((item) => (
-                <Link
-                  key={item.name}
-                  href={item.href}
-                  onClick={closeMenu}
-                  className="border-b border-slate-800/60 py-4 text-sm text-slate-300 transition hover:text-sky-400"
-                >
-                  {item.name}
-                </Link>
-              ))}
+              {siteConfig.navigation.map((item) => {
+                const resolvedHref = getHref(item.href);
+                return (
+                  <Link
+                    key={item.name}
+                    href={resolvedHref}
+                    onClick={(e) => handleNavClick(e, item.href)}
+                    className="border-b border-slate-800/60 py-4 text-sm text-slate-300 transition hover:text-sky-400"
+                  >
+                    {item.name}
+                  </Link>
+                );
+              })}
 
-              <a
+              <Link
                 href={siteConfig.resume.url}
-                target="_blank"
-                rel="noopener noreferrer"
+                onClick={closeMenu}
                 className="mt-5 rounded-lg bg-sky-400 px-4 py-3 text-center text-sm font-semibold text-slate-950"
               >
-              {siteConfig.resume.label} Download
-              </a>
+                {siteConfig.resume.label}
+              </Link>
             </div>
           </nav>
         </div>

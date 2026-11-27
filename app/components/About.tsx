@@ -28,22 +28,29 @@ export default function About() {
             {/* Highlights */}
             <div className="mt-10 grid gap-4 sm:grid-cols-3">
               <div className="rounded-xl border border-slate-800 bg-slate-900/50 p-5">
-                <p className="text-2xl font-bold text-white">
+                <p className="text-2xl font-bold text-sky-400">
                   {siteConfig.experienceSection.year}
                 </p>
-                <p className="mt-1 text-sm text-slate-500">Years Experience</p>
-              </div>
-
-              <div className="rounded-xl border border-slate-800 bg-slate-900/50 p-5">
-                <p className="text-2xl font-bold text-white">Full</p>
-                <p className="mt-1 text-sm text-slate-500">Stack Development</p>
-              </div>
-
-              <div className="rounded-xl border border-slate-800 bg-slate-900/50 p-5">
-                <p className="text-2xl font-bold text-white">Web</p>
-                <p className="mt-1 text-sm text-slate-500">
-                  & Mobile Solutions
+                <p className="mt-1 text-sm font-medium text-slate-300">
+                  Years of Experience
                 </p>
+                <p className="mt-0.5 text-xs text-slate-500">Production Web & ERP</p>
+              </div>
+
+              <div className="rounded-xl border border-slate-800 bg-slate-900/50 p-5">
+                <p className="text-2xl font-bold text-sky-400">10+</p>
+                <p className="mt-1 text-sm font-medium text-slate-300">
+                  Projects Delivered
+                </p>
+                <p className="mt-0.5 text-xs text-slate-500">Enterprise & Client</p>
+              </div>
+
+              <div className="rounded-xl border border-slate-800 bg-slate-900/50 p-5">
+                <p className="text-2xl font-bold text-sky-400">Azure</p>
+                <p className="mt-1 text-sm font-medium text-slate-300">
+                  Cloud Deployment
+                </p>
+                <p className="mt-0.5 text-xs text-slate-500">CI/CD & DevOps</p>
               </div>
             </div>
           </div>

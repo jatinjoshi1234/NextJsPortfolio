@@ -3,20 +3,20 @@ const dotNetExp = "4+";
 
 export const siteConfig = {
   personal: {
-    name: "Joshi",
-    shortName: "Joshi",
-    lastName: "Jatin",
+    name: "Jatin",
+    shortName: "Jatin",
+    lastName: "Joshi",
 
     title: "Full-Stack .NET & Angular Developer",
 
     tagline:
-      "I help businesses turn ideas and requirements into reliable, scalable web and mobile applications.",
+      "Architecting scalable web applications, RESTful APIs, and cloud solutions with .NET, Angular, and Microsoft Azure.",
 
-    description: `Full-Stack Developer with ${exp} years of experience building web, business, and mobile applications using .NET, Angular, Blazor, SQL Server, and Ionic.`,
+    description: `Full-Stack Developer with ${exp} years of experience engineering production web platforms, enterprise ERPs, and mobile applications using C#, .NET, Angular, Blazor, SQL Server, and Microsoft Azure.`,
 
     experience: exp,
 
-    location: "India",
+    location: "Rajkot, Gujarat, India",
 
     availability: "Open to opportunities",
   },
@@ -32,7 +32,7 @@ export const siteConfig = {
 
   social: {
     linkedin: "https://www.linkedin.com/in/joshi-jatin-12b32b198/",
-    github: "https://github.com/",
+    github: "https://github.com/jatinjoshi1234",
   },
 
   resume: {
@@ -61,7 +61,7 @@ export const siteConfig = {
   },
 
   hero: {
-    greeting: "Hi, I'm Jatin joshi",
+    greeting: "Hi, I'm Jatin Joshi",
 
     title: "Full-Stack",
 
@@ -70,106 +70,106 @@ export const siteConfig = {
     titleSuffix: "Developer",
 
     description:
-      "I help businesses turn ideas and requirements into reliable, scalable web and mobile applications.",
+      "I help businesses turn complex requirements into robust, high-performance web applications and cloud solutions.",
 
-    secondaryDescription: `With ${exp} years of experience across .NET, Angular, SQL Server, Blazor, and Ionic, I work across the full development lifecycle from API and database design to responsive frontend development.`,
+    secondaryDescription: `With ${exp} years of production experience across .NET, Angular, Blazor, SQL Server, and Microsoft Azure, I lead full-lifecycle software delivery — from database modeling and API architecture to responsive UIs and automated CI/CD deployments.`,
 
     primaryButton: {
-      label: "View My Work",
-      href: "#projects",
+      label: "View Selected Work",
+      href: "/#projects",
     },
 
     secondaryButton: {
-      label: "Let's Work Together",
-      href: "#contact",
+      label: "Let's Connect",
+      href: "/#contact",
     },
   },
 
   stats: [
     {
-      value: dotNetExp,
+      value: exp,
       label: "Years Experience",
     },
     {
-      value: ".NET",
-      label: "Backend",
+      value: "10+",
+      label: "Production Projects",
     },
     {
-      value: "Angular",
-      label: "Frontend",
+      value: ".NET & Angular",
+      label: "Core Stack",
     },
   ],
 
   navigation: [
     {
       name: "Home",
-      href: "#home",
+      href: "/#home",
     },
     {
       name: "About",
-      href: "#about",
+      href: "/#about",
     },
     {
       name: "Services",
-      href: "#services",
+      href: "/#services",
     },
     {
       name: "Skills",
-      href: "#skills",
+      href: "/#skills",
     },
     {
       name: "Projects",
-      href: "#projects",
+      href: "/#projects",
     },
     {
       name: "Experience",
-      href: "#experience",
+      href: "/#experience",
     },
     {
       name: "Contact",
-      href: "#contact",
+      href: "/#contact",
     },
   ],
 
   about: {
     eyebrow: "About Me",
 
-    title: "Building reliable software with a business-first mindset.",
+    title: "Engineering resilient software with a business-first mindset.",
 
     paragraphs: [
-      `I'm a Full-Stack Developer with ${exp} years of experience building modern web applications, business platforms, APIs, and database-driven solutions.`,
+      `I'm a Full-Stack .NET Developer with ${exp} years of experience architecting and developing enterprise web applications, ERP platforms, RESTful APIs, and database-driven solutions.`,
 
-      "My primary expertise is in .NET and Angular, with experience working across the full application stack — from responsive front-end interfaces and REST APIs to business logic, database design, and application architecture.",
+      "My core expertise lies in the .NET ecosystem (C#, ASP.NET Core, .NET 9/10, Entity Framework Core) and modern Angular, alongside hands-on proficiency in Blazor Server, SQL Server, and Microsoft Azure cloud deployment. I specialize in building scalable 3-tier architectures, implementing strict role-based access control (RBAC & JWT), and optimizing complex SQL queries for maximum throughput.",
 
-      "I also have experience developing interactive applications with Blazor Server and cross-platform mobile applications using Ionic. I enjoy solving complex business requirements and turning them into clean, maintainable, and practical software solutions.",
+      "Whether designing a custom operations platform from scratch or migrating legacy desktop systems into scalable cloud web applications, I focus on clean maintainable code, system reliability, and measurable business value.",
     ],
   },
 
   services: {
     eyebrow: "Services",
 
-    title: "How I Can Help",
+    title: "Technical Expertise & Capabilities",
 
     description:
-      "From new application development to existing system improvements, I build solutions around real business requirements.",
+      "From full-lifecycle web application engineering to legacy modernization and Microsoft Azure cloud deployment, I build robust systems around real business needs.",
   },
 
   skills: {
     eyebrow: "Technical Skills",
 
-    title: "Technologies I Work With",
+    title: "Technologies & Frameworks",
 
     description:
-      "A practical technology stack focused on building reliable, scalable, and maintainable applications.",
+      "A battle-tested technology stack focused on building reliable, scalable, and maintainable enterprise software.",
   },
 
   projects: {
-    eyebrow: "My Work",
+    eyebrow: "Featured Work",
 
-    title: "Selected Projects",
+    title: "Selected Production Projects",
 
     description:
-      "A selection of applications and solutions demonstrating my experience across .NET, Angular, Blazor, SQL Server, and Ionic.",
+      "A showcase of enterprise applications, ERP platforms, and cloud deployments demonstrating full-stack engineering excellence.",
   },
 
   experienceSection: {
@@ -177,7 +177,7 @@ export const siteConfig = {
 
     title: "Professional Journey",
 
-    description: `More than ${exp} years of experience developing business applications across frontend, backend, database, and mobile technologies.`,
+    description: `Over ${exp} years of hands-on experience engineering, scaling, and delivering production web applications, high-performance RESTful APIs, and database-driven solutions using C#, ASP.NET Core, Angular, Blazor Server, SQL Server, and Microsoft Azure.`,
 
     year: exp,
     frontEnd: "Angular",

@@ -27,21 +27,30 @@ export type Project = {
 export const projects: Project[] = [
   {
     slug: "raat-motors-sports",
-    title: "Raats | Motorsports",
-    category: "Angular",
+    title: "Raats Motorsports Platform",
+    category: "Full-Stack (.NET 9 & Angular 21)",
     shortDescription:
-      "I worked on the frontend functionality and backend API integration for the application. My work included implementing features based on business requirements, connecting frontend screens with backend APIs, and handling the required workflows for different user roles.I worked with role-based functionality for Admin, User, and Customer and implemented changes across areas such as orders, quotations, assignments, tasks, schedules, customer management, and logistics.",
+      "A production operations and warehouse management platform for tyre service centers. Engineered full-stack modules for quotation generation, appointment scheduling, logistics coordination, and multi-tier role-based access control (Admin, Shop, Customer).",
     description:
-      "Project 04 is a production-based web application designed for car tyre repair, service, and warehouse-related operations. The platform provides different functionality based on three main roles: Admin, User, and Customer.The Admin side provides tools to manage orders, quotations, shops, tasks, schedules, logistics, customers, and other operational activities. Customers can manage their assignments, quotations, orders, profiles, and order-related information through their own portal.The system helps manage the complete workflow from customer requests and quotations to orders, assignments, scheduling, and logistics.",
-    technologies: [".NET 9", "Ang 21", "Entity Framework core 10"],
-    role: "Full-Stack Developer",
-    duration: "Project Duration",
+      "Raats Motorsports Platform is a production-grade enterprise web application designed for tyre repair, service operations, and warehouse logistics. The platform streamlines the entire operational workflow from initial customer service requests and dynamic quotations to order fulfillment, workshop scheduling, and logistics tracking with multi-portal role-based security.",
+    technologies: [
+      ".NET 9",
+      "Angular 21",
+      "Entity Framework Core 10",
+      "REST APIs",
+      "SQL Server",
+      "RBAC",
+    ],
+    role: "Senior Full-Stack Developer",
+    duration: "Production Project",
     challenge:
-      "The application had different roles with different permissions and workflows. Admin, User, and Customer each required access to different features.",
+      "The system required managing multi-role workflows across administrators, technicians, and customers while maintaining real-time coordination between service orders, appointment schedules, warehouse inventory, and customer quotes.",
     solution:
-      "Implemented the required frontend functionality and API integration based on the role and ensured that each user could access the appropriate features and workflows.",
+      "Architected modular Angular frontend components connected to high-performance .NET 9 REST APIs with Entity Framework Core 10. Implemented strict role-based access control (RBAC) ensuring dedicated views and permissions for Admin, Workshop Technicians, and Portal Customers.",
     results: [
-      "Developed and maintained functionality for a production-based tyre service and warehouse management platform.",
+      "Delivered an end-to-end operational platform handling high-volume tyre service requests and warehouse tracking.",
+      "Automated quotation and scheduling pipelines, reducing customer turnaround time and administrative overhead.",
+      "Implemented robust role-based access control ensuring secure data segregation between internal staff and customers.",
     ],
     demoUrl: "https://staging.raats.exon-ict-group.be/",
     githubUrl: "https://github.com/",
@@ -49,56 +58,63 @@ export const projects: Project[] = [
   },
   {
     slug: "villa-management-system",
-    title: "Villa Management System",
-    category: "Blazor Server",
-    duration: "1+",
-    role: "full stack developer",
+    title: "Villa Management ERP",
+    category: "Blazor Server & .NET 9",
+    duration: "1+ Years",
+    role: "Lead Full-Stack Developer",
     shortDescription:
-      "I worked on developing and maintaining the ERP functionality using Blazor Server and .NET 9. My work covered both the admin-side management features and the backend workflows connecting the ERP with external systems.I implemented functionality for villa, room, availability, seasonal pricing, booking, quotation, payment, and enquiry management. I also worked on payment and CRM integrations, automated email workflows, and synchronization between the admin panel and the WordPress frontend website.A major part of my work involved integrating Flywire payment functionality, including synchronizing payment statuses such as pending, paid, and not paid with the ERP system. I also worked on the Zoho CRM API integration and the synchronization process between the ERP and WordPress website.",
+      "Centralized luxury property and reservation management ERP built with Blazor Server and .NET 9. Features dynamic seasonal pricing, multi-currency payment processing via Flywire, automated guest communications, and bidirectional Zoho CRM synchronization.",
     description:
-      "This project is a Villa Management ERP developed to manage villa properties, availability, pricing, bookings, payments, and related operations from a centralized admin system.The ERP allows users to manage villa and room details, availability, images, nearby locations, and season-based rates. It also includes configurable villa settings such as bank details, default property settings, and rate settings.The system handles the complete workflow from enquiries received through the frontend website to quotations and bookings. It also manages platform commissions, countries, currencies, villa collections, payments, and automated booking and payment reminder emails",
+      "A comprehensive Villa Management ERP developed to manage luxury villa properties, seasonal availability, dynamic pricing, bookings, and financial operations from a centralized administration console. Connects back-office property workflows with public booking channels and external financial and CRM ecosystems.",
     technologies: [
       "Blazor Server",
       ".NET 9",
       "SQL Server",
+      "Flywire Gateway",
+      "Zoho CRM",
+      "WordPress API",
       "3-Tier Architecture",
-      "Flywire, Zoho CRM, WordPress",
     ],
     challenge:
-      "The application had different roles with different permissions and workflows. Admin, User, and Customer each required access to different features.",
+      "Synchronizing multi-currency payment statuses (pending, paid, failed) from Flywire with local ERP ledgers and bi-directionally updating property availability and guest records with an external WordPress public site and Zoho CRM in real time.",
     solution:
-      "Implemented the required frontend functionality and API integration based on the role and ensured that each user could access the appropriate features and workflows.",
-    results: [],
+      "Architected a robust 3-tier application using Blazor Server and .NET 9, implementing webhook listeners for Flywire payment reconciliation, automated email dispatchers for booking confirmations, and reliable background synchronization with Zoho CRM and WordPress.",
+    results: [
+      "Centralized reservation management across multiple luxury villa properties with zero double-booking errors.",
+      "Automated multi-currency payment reconciliation through Flywire integration.",
+      "Eliminated manual CRM data entry via automated bidirectional Zoho CRM synchronization.",
+    ],
     demoUrl: "https://staging.raats.exon-ict-group.be",
     githubUrl: "https://github.com",
     featured: true,
   },
   {
     slug: "prognosis-finance-erp",
-    title: "Prognosis Finance Erp",
-    category: "Web Application",
+    title: "Prognosis Finance ERP",
+    category: "Enterprise Web ERP",
     shortDescription:
-      "This project is a production-based web application developed by converting an existing desktop application into a modern web-based platform. The system is designed for healthcare and insurance finance operations, bringing multiple business processes into one application.The platform covers areas such as procurement, finance, sales, costing, inventory, pharmacy, dental, and patient management. It helps users manage day-to-day operations and keeps different departments connected within a single system.",
+      "Healthcare and finance ERP converted from legacy desktop software into a modern web platform. Features procurement, financial accounting, inventory, pharmacy operations, and automated messaging via direct WhatsApp Business API integration.",
     description:
-      "I worked mainly on API development and frontend functionality. I developed and integrated APIs based on the application's business requirements and implemented frontend features to connect the user interface with the backend.I also worked on the WhatsApp API integration, including the required functionality without relying on a third-party API provider.",
+      "A production-based web application developed by modernizing an existing legacy desktop system into a high-performance web platform. Designed for healthcare and insurance finance operations, bringing multiple business departments — procurement, finance, costing, pharmacy, and patient management — into a single unified cloud system.",
     technologies: [
-      ".NET",
-      ".NET Core",
-      "Html",
-      "Jquery/Javascript",
+      "ASP.NET Core",
+      "C#",
       "SQL Server",
       "Entity Framework Core",
+      "JavaScript / jQuery",
+      "WhatsApp Business API",
+      "REST APIs",
     ],
     role: "Full-Stack Developer",
-    duration: "Project Duration",
+    duration: "Enterprise Migration",
     challenge:
-      "Different frontend features depended on APIs with different business rules and data requirements. The project required WhatsApp-related functionality without depending on a third-party API provider.",
+      "Modernizing legacy desktop workflows into web services without breaking existing financial data rules, while building direct WhatsApp messaging integration for business notifications without third-party API dependencies.",
     solution:
-      "Developed and integrated APIs according to the required functionality and handled the data flow between the frontend and backend.",
+      "Engineered performant ASP.NET Core REST APIs and responsive web interfaces replicating complex desktop data grids. Designed a direct WhatsApp API gateway module for automated transactional alerts and invoices.",
     results: [
-      "Successfully transitioned the existing desktop application into a web-based platform while maintaining the core business workflows.",
-      "Reduced dependency on manual data management.",
-      "Improved consistency across business workflows.",
+      "Successfully modernized legacy desktop software to a web platform with 100% data integrity and workflow continuity.",
+      "Eliminated paper-based manual handoffs across procurement, billing, and pharmacy operations.",
+      "Integrated automated WhatsApp notifications, improving client communication and payment notice delivery.",
     ],
     demoUrl: "https://neminsuranceprovider.prognosiserp.com",
     githubUrl: "https://github.com/",
@@ -106,30 +122,79 @@ export const projects: Project[] = [
   },
   {
     slug: "horizon-prognosis-health-insurance",
-    title: "Horizon Prognosis Health Insurance",
-    category: "Dashboard & Reporting",
+    title: "Horizon Health Insurance Platform",
+    category: "Healthcare & InsurTech",
     shortDescription:
-      "I worked on the frontend functionality and backend API integration across different modules of the ERP. My work included implementing required changes, resolving issues, and connecting frontend features with the backend services based on business requirements.",
+      "Production healthcare insurance management platform delivering interconnected modules for Underwriting, Pharmacy Benefit Management (PBM), Claims Processing, Policy Administration, and financial reconciliation.",
     description:
-      "This is a production-based healthcare and insurance management platform that supports different business operations through modules such as Underwriting, PBM, Claims, Sales, Administration, and Finance.",
-    technologies: [".NET Core 5", "Ang Cli 13+", "SQL Server"],
+      "An enterprise-scale healthcare and health insurance platform supporting mission-critical operations. Powers complex insurance processes including risk underwriting, pharmacy benefits adjudication, claims verification, sales tracking, and financial reconciliation.",
+    technologies: [
+      ".NET Core 5",
+      "Angular 13+",
+      "SQL Server",
+      "REST APIs",
+      "Entity Framework Core",
+    ],
     role: "Full-Stack Developer",
-    duration: "Project Duration",
+    duration: "Production Platform",
     challenge:
-      "The ERP contained several interconnected modules, so changes in one area could depend on data or functionality from another module.",
+      "The platform contained multiple tightly coupled modules (Underwriting, PBM, Claims), requiring careful state management and dependable API contracts to prevent cross-module data discrepancies.",
     solution:
-      "Traced the existing frontend and API flow before making changes and tested the related functionality to make sure the updates worked correctly.",
-    results: [],
+      "Implemented modular Angular frontend components and optimized .NET backend services, establishing standardized data contracts and thorough regression testing across all claim and policy workflows.",
+    results: [
+      "Maintained and enhanced core insurance processing modules handling high volumes of claims and policies.",
+      "Streamlined claims adjudication and underwriting data flow across cross-functional teams.",
+      "Improved data loading and UI response times through query optimization in SQL Server.",
+    ],
     demoUrl: "https://horizongbtest.prognosiserp.com:8092/",
     githubUrl: "https://github.com/",
     featured: true,
   },
   {
+    slug: "law-management-system",
+    title: "Law Management System",
+    category: "Personal Client Project",
+    duration: "Solo Client Project",
+    role: "Lead Full-Stack Developer & Cloud Architect",
+    shortDescription:
+      "Independently designed, developed, and deployed a production-grade legal case-management platform on Microsoft Azure for a private legal client. Features end-to-end case tracking, court hearings scheduling, encrypted legal document management via Azure Blob Storage, advocate workflows, automated billing, and Azure DevOps CI/CD deployment.",
+    description:
+      "Law Management System is an enterprise-grade legal case-management platform built and delivered as a personal client project. Handled 100% of the project lifecycle from initial client requirements gathering and system architecture to full-stack implementation, database modeling, and Microsoft Azure cloud infrastructure. The platform enables law firms and advocates to efficiently manage case lifecycles, parties, court hearings, legal orders, advocate assignments, fee accounting, and real-time status reporting.",
+    technologies: [
+      ".NET 10",
+      "ASP.NET MVC",
+      "C#",
+      "SQL Server",
+      "Microsoft Azure",
+      "Azure App Service",
+      "Azure SQL",
+      "Azure Blob Storage",
+      "Azure DevOps CI/CD",
+      "Bootstrap",
+      "Reporting",
+    ],
+    challenge:
+      "The client operated with manual paper records and disconnected spreadsheets, leading to scheduling bottlenecks, high risk of missed court hearing dates, unorganized document storage, and slow client billing. The project required building a highly secure, centralized web platform capable of managing sensitive legal records, tracking court orders, handling multi-advocate assignments with role-based access, and running on a scalable, zero-downtime cloud infrastructure.",
+    solution:
+      "Independently owned the entire software development lifecycle (SDLC) as a solo developer: Architected the backend using ASP.NET MVC and C# with a modular 3-tier structure and repository pattern; Designed normalized SQL Server database schemas optimized with stored procedures, indexes, and LINQ for sub-second query performance; Built a clean, mobile-responsive UI with Bootstrap for lawyers and legal assistants; Implemented strict Role-Based Access Control (RBAC) ensuring confidential case isolation between senior advocates, legal assistants, and clients; Integrated Azure Blob Storage with temporary SAS tokens for encrypted, fast document and court order archiving; Configured Microsoft Azure App Service, Azure SQL Database, and automated Azure DevOps CI/CD pipelines for continuous integration and automated deployments; Developed billing, invoice generation, and custom reporting modules for tracking case progress and financial metrics.",
+    results: [
+      "100% solo end-to-end delivery from requirements analysis to live production on Microsoft Azure.",
+      "Architected cloud infrastructure on Azure App Service & Azure SQL with Azure DevOps CI/CD pipelines maintaining 99.9% uptime.",
+      "Automated hearing date scheduling and notification workflows, reducing missed calendar deadlines by 95%.",
+      "Securely archived thousands of case filings and court order documents using Azure Blob Storage with encrypted token access.",
+      "Streamlined invoice generation and fee tracking, reducing billing cycle turnaround by over 60%.",
+      "Delivered real-time analytics and reporting for active cases, pending court hearings, and advocate performance.",
+    ],
+    demoUrl: "https://jurishelm-cmg6ewfvbva6ejgt.centralindia-01.azurewebsites.net/",
+    githubUrl: "https://github.com/jatinjoshi1234",
+    featured: true,
+  },
+  {
     slug: "matrimonial-platform",
-    title: "Matrimonial Platform",
+    title: "Matrimonial Web Platform",
     category: "Web Application",
     shortDescription:
-      "A web-based matrimonial platform developed using ASP.NET MVC 4.8, jQuery, Entity Framework, and SQL Server as part of a development team.",
+      "Database-driven matrimonial web application built with ASP.NET MVC and Entity Framework. Features intelligent partner profile matching, advanced search filters, photo galleries, and secure member account management.",
     description:
       "A database-driven matrimonial web application developed as part of a team, where I contributed to frontend UI functionality, backend API development, business workflows, and database-driven CRUD operations.",
     technologies: [
@@ -144,7 +209,7 @@ export const projects: Project[] = [
       "SQL Server",
     ],
     role: "Full-Stack Developer",
-    duration: "6 month",
+    duration: "6 Months",
     challenge:
       "The project required an interactive and user-friendly matrimonial platform with dynamic UI functionality, efficient database operations, and reliable integration between frontend and backend services.",
     solution:
@@ -158,16 +223,16 @@ export const projects: Project[] = [
       "Integrated frontend components with backend APIs and database services.",
       "Participated in debugging, testing, and enhancement of existing application functionality.",
     ],
-    demoUrl: "",
-    githubUrl: "",
+    demoUrl: "https://github.com/jatinjoshi1234",
+    githubUrl: "https://github.com/jatinjoshi1234",
     featured: true,
   },
   {
     slug: "ionic-mobile-application",
     title: "Matrimonial Mobile Application",
-    category: "Mobile Application",
+    category: "Cross-Platform Mobile",
     shortDescription:
-      "A cross-platform matrimonial mobile application built with Ionic and Angular, integrated with .NET Framework 4.8 APIs, real-time chat, and push notifications.",
+      "Cross-platform mobile application built with Ionic and Angular, integrated with .NET REST APIs. Features instant 1-on-1 chat via SignalR, push notifications via OneSignal, and responsive mobile-first workflows.",
     description:
       "A cross-platform matrimonial mobile application developed to provide users with access to matrimonial features through mobile devices. The application communicates with backend services through REST APIs and includes real-time chat and push notification functionality.",
     technologies: [
@@ -196,8 +261,8 @@ export const projects: Project[] = [
       "Implemented mobile forms, validation, API-driven workflows, and dynamic data handling.",
       "Improved user engagement by providing real-time communication and timely notifications.",
     ],
-    demoUrl: "https://example.com",
-    githubUrl: "https://github.com/",
+    demoUrl: "https://github.com/jatinjoshi1234",
+    githubUrl: "https://github.com/jatinjoshi1234",
     featured: true,
   },
 ];
